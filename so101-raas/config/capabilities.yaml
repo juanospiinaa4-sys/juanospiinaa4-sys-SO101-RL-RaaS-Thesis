@@ -1,0 +1,60 @@
+capabilities:
+  touch:
+    name: "Touch"
+    description: "Move the SO101 end effector until it touches the target object."
+    training_environment: "WarpTouch-v1"
+    deployment_environment: "MuJoCoTouch-v1"
+    algorithm: "PPO"
+    policy_version: "touch-ppo-seed5-v1"
+    checkpoint: "C:/RobotReachProject/so101-nexus/runs/WarpTouch-v1__ppo__5__1788259219/best_agent.pt"
+    enabled: true
+    episode_length: 512
+    video_fps: 30
+
+  look_at:
+    name: "LookAt"
+    description: "Orient the SO101 wrist camera toward the target object."
+    training_environment: "WarpLookAt-v1"
+    deployment_environment: "MuJoCoLookAt-v1"
+    algorithm: "PPO"
+    policy_version: "lookat-ppo-seed5-v1"
+    checkpoint: "C:/RobotReachProject/so101-nexus/runs/WarpLookAt-v1__ppo__5__1788320085/best_agent.pt"
+    enabled: true
+    episode_length: 512
+    video_fps: 30
+
+  move:
+    name: "Move"
+    description: "Move the SO101 tool center point by the requested displacement."
+    training_environment: "WarpMove-v1"
+    deployment_environment: "MuJoCoMove-v1"
+    algorithm: "PPO"
+    policy_version: "move-ppo-seed5-v1"
+    checkpoint: "C:/RobotReachProject/so101-nexus/runs/WarpMove-v1__ppo__5__1788326314/best_agent.pt"
+    enabled: true
+    episode_length: 512
+    video_fps: 30
+
+  pick_lift:
+    name: "Pick & Lift"
+    description: "Grasp the object and lift it above the task success threshold."
+    training_environment: "WarpPickLift-v1"
+    deployment_environment: "MuJoCoPickLift-v1"
+    algorithm: "BC + PPO"
+    policy_version: "picklift-bcppo-seed2-qualified-v1"
+    checkpoint: "C:/RobotReachProject/so101-nexus/runs/WarpPickLift-v1__bc_ppo__2__1788536867/best_eval_agent.pt"
+    enabled: true
+    episode_length: 512
+    video_fps: 30
+
+  pick_and_place:
+    name: "Pick & Place"
+    description: "Grasp, transport, place and release the object on the target."
+    training_environment: "WarpPickAndPlace-v1"
+    deployment_environment: "MuJoCoPickAndPlace-v1"
+    algorithm: "Curriculum RL V8"
+    policy_version: "pickplace-curriculum-v8-seed1"
+    checkpoint: "C:/RobotReachProject/so101-nexus/runs/WarpPickAndPlace-v1__curriculum_v8_stage7_progressive__1__1789050600/FINAL_pickandplace_v8_seed1_best_mujoco.pt"
+    enabled: true
+    episode_length: 512
+    video_fps: 30

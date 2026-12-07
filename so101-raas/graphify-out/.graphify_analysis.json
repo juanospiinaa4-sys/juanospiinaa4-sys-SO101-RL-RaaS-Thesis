@@ -1,0 +1,622 @@
+{
+  "communities": {
+    "0": [
+      "collections",
+      "data_final_heldout_nominal_v1_nexus_mujoco",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_close",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_execute",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_execute_norm",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_execute_publish",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_init",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_jsonable",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_load_policy",
+      "data_final_heldout_nominal_v1_nexus_mujoco_nexusmujocoexecutor_position_error_from_info",
+      "data_final_heldout_nominal_v1_nexus_mujoco_py_any",
+      "data_final_heldout_nominal_v1_nexus_mujoco_rationale_1",
+      "data_final_heldout_nominal_v1_nexus_mujoco_rationale_69",
+      "dataclasses",
+      "os",
+      "protocol",
+      "raas_artifacts",
+      "raas_artifacts_ensure_artifact_dirs",
+      "raas_artifacts_live_frame_path",
+      "raas_artifacts_py_any",
+      "raas_artifacts_py_path",
+      "raas_artifacts_rationale_44",
+      "raas_artifacts_telemetry_path",
+      "raas_artifacts_video_path",
+      "raas_artifacts_write_telemetry",
+      "raas_capabilities_init",
+      "raas_capabilities_registry_get_capability_registry",
+      "raas_executors_base",
+      "raas_executors_base_executionresult",
+      "raas_executors_base_robotexecutor",
+      "raas_executors_base_robotexecutor_close",
+      "raas_executors_base_robotexecutor_execute",
+      "raas_executors_factory",
+      "raas_executors_mock",
+      "raas_executors_mock_mockexecutor",
+      "raas_executors_mock_mockexecutor_close",
+      "raas_executors_mock_mockexecutor_execute",
+      "raas_executors_nexus_mujoco",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_close",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_execute",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_execute_norm",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_execute_publish",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_init",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_jsonable",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_load_policy",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_nexusmujocoexecutor_position_error_from_info",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_py_any",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_rationale_1",
+      "raas_executors_nexus_mujoco_before_status_semantics_fix_rationale_69",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_close",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_execute",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_execute_norm",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_execute_publish",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_init",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_jsonable",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_load_policy",
+      "raas_executors_nexus_mujoco_nexusmujocoexecutor_position_error_from_info",
+      "raas_executors_nexus_mujoco_py_any",
+      "raas_executors_nexus_mujoco_rationale_1",
+      "raas_executors_nexus_mujoco_rationale_69",
+      "raas_executors_nexus_warp",
+      "raas_executors_nexus_warp_nexuswarpexecutor",
+      "raas_executors_nexus_warp_nexuswarpexecutor_close",
+      "raas_executors_nexus_warp_nexuswarpexecutor_execute",
+      "raas_executors_nexus_warp_nexuswarpexecutor_init",
+      "raas_executors_nexus_warp_nexuswarpexecutor_norm",
+      "raas_executors_nexus_warp_nexuswarpexecutor_reset",
+      "raas_executors_nexus_warp_rationale_1",
+      "raas_robustness",
+      "raas_robustness_perturbationconfig",
+      "raas_robustness_perturbationconfig_active",
+      "raas_robustness_perturbationconfig_as_dict",
+      "raas_robustness_perturbationconfig_from_parameters",
+      "raas_robustness_py_any",
+      "raas_robustness_rationale_1",
+      "random",
+      "sys",
+      "time",
+      "typing"
+    ],
+    "1": [
+      "argparse",
+      "concurrent_futures",
+      "csv",
+      "dashboard_app",
+      "dashboard_app_analytics_frame",
+      "dashboard_app_before_metrics_semantics_fix",
+      "dashboard_app_before_metrics_semantics_fix_analytics_frame",
+      "dashboard_app_before_metrics_semantics_fix_get",
+      "dashboard_app_before_metrics_semantics_fix_status_badge",
+      "dashboard_app_get",
+      "dashboard_app_status_badge",
+      "data_final_heldout_nominal_v1_qualification_suite",
+      "data_final_heldout_nominal_v1_qualification_suite_fmean",
+      "data_final_heldout_nominal_v1_qualification_suite_main",
+      "data_final_heldout_nominal_v1_qualification_suite_median",
+      "data_final_heldout_nominal_v1_qualification_suite_wilson_interval",
+      "data_final_heldout_nominal_v1_robustness_suite",
+      "data_final_heldout_nominal_v1_robustness_suite_fmean",
+      "data_final_heldout_nominal_v1_robustness_suite_load_baseline",
+      "data_final_heldout_nominal_v1_robustness_suite_main",
+      "data_final_heldout_nominal_v1_robustness_suite_median",
+      "data_final_heldout_nominal_v1_robustness_suite_py_path",
+      "data_final_heldout_nominal_v1_robustness_suite_wilson_interval",
+      "data_final_heldout_nominal_v1_worker_main_main",
+      "data_final_heldout_robustness_v1_robustness_suite",
+      "data_final_heldout_robustness_v1_robustness_suite_fmean",
+      "data_final_heldout_robustness_v1_robustness_suite_load_baseline",
+      "data_final_heldout_robustness_v1_robustness_suite_main",
+      "data_final_heldout_robustness_v1_robustness_suite_median",
+      "data_final_heldout_robustness_v1_robustness_suite_py_path",
+      "data_final_heldout_robustness_v1_robustness_suite_wilson_interval",
+      "experiments_batch_experiment",
+      "experiments_batch_experiment_main",
+      "experiments_load_test",
+      "experiments_load_test_main",
+      "experiments_load_test_submit",
+      "experiments_qualification_suite",
+      "experiments_qualification_suite_fmean",
+      "experiments_qualification_suite_main",
+      "experiments_qualification_suite_median",
+      "experiments_qualification_suite_wilson_interval",
+      "experiments_robustness_suite",
+      "experiments_robustness_suite_before_action_noise_v2",
+      "experiments_robustness_suite_before_action_noise_v2_fmean",
+      "experiments_robustness_suite_before_action_noise_v2_load_baseline",
+      "experiments_robustness_suite_before_action_noise_v2_main",
+      "experiments_robustness_suite_before_action_noise_v2_median",
+      "experiments_robustness_suite_before_action_noise_v2_py_path",
+      "experiments_robustness_suite_before_action_noise_v2_wilson_interval",
+      "experiments_robustness_suite_fmean",
+      "experiments_robustness_suite_load_baseline",
+      "experiments_robustness_suite_main",
+      "experiments_robustness_suite_median",
+      "experiments_robustness_suite_py_path",
+      "experiments_robustness_suite_wilson_interval",
+      "httpx",
+      "json",
+      "pandas",
+      "raas_db_session_init_db",
+      "raas_worker_main_before_status_semantics_fix_main",
+      "raas_worker_main_main",
+      "requests",
+      "signal",
+      "statistics",
+      "streamlit"
+    ],
+    "2": [
+      "basesettings",
+      "data_final_heldout_nominal_v1_task_service",
+      "data_final_heldout_nominal_v1_task_service_cancel_task",
+      "data_final_heldout_nominal_v1_task_service_create_task",
+      "data_final_heldout_nominal_v1_task_service_get_task",
+      "data_final_heldout_nominal_v1_task_service_list_robots",
+      "data_final_heldout_nominal_v1_task_service_list_tasks",
+      "data_final_heldout_nominal_v1_task_service_parameters_to_dict",
+      "data_final_heldout_nominal_v1_task_service_py_any",
+      "data_final_heldout_nominal_v1_task_service_py_session",
+      "data_final_heldout_nominal_v1_task_service_rationale_18",
+      "data_final_heldout_nominal_v1_task_service_system_metrics",
+      "data_final_heldout_nominal_v1_task_service_utcnow",
+      "data_final_heldout_nominal_v1_worker_main",
+      "data_final_heldout_nominal_v1_worker_main_utcnow",
+      "data_final_heldout_nominal_v1_worker_main_worker",
+      "data_final_heldout_nominal_v1_worker_main_worker_claim_task",
+      "data_final_heldout_nominal_v1_worker_main_worker_execute_task",
+      "data_final_heldout_nominal_v1_worker_main_worker_heartbeat",
+      "data_final_heldout_nominal_v1_worker_main_worker_init",
+      "data_final_heldout_nominal_v1_worker_main_worker_loop",
+      "data_final_heldout_nominal_v1_worker_main_worker_register",
+      "data_final_heldout_nominal_v1_worker_main_worker_stop",
+      "datetime",
+      "declarativebase",
+      "enum",
+      "listens_for",
+      "pydantic_settings",
+      "raas_core_config",
+      "raas_core_config_get_settings",
+      "raas_core_config_settings",
+      "raas_db_models",
+      "raas_db_models_base",
+      "raas_db_models_robot",
+      "raas_db_models_robotstatus",
+      "raas_db_models_task",
+      "raas_db_models_taskresult",
+      "raas_db_models_taskstatus",
+      "raas_db_models_utcnow",
+      "raas_db_session",
+      "raas_db_session_sqlite_pragmas",
+      "raas_executors_factory_build_executor",
+      "raas_services_task_service",
+      "raas_services_task_service_before_metrics_semantics_fix",
+      "raas_services_task_service_before_metrics_semantics_fix_cancel_task",
+      "raas_services_task_service_before_metrics_semantics_fix_create_task",
+      "raas_services_task_service_before_metrics_semantics_fix_get_task",
+      "raas_services_task_service_before_metrics_semantics_fix_list_robots",
+      "raas_services_task_service_before_metrics_semantics_fix_list_tasks",
+      "raas_services_task_service_before_metrics_semantics_fix_parameters_to_dict",
+      "raas_services_task_service_before_metrics_semantics_fix_py_any",
+      "raas_services_task_service_before_metrics_semantics_fix_py_session",
+      "raas_services_task_service_before_metrics_semantics_fix_rationale_18",
+      "raas_services_task_service_before_metrics_semantics_fix_system_metrics",
+      "raas_services_task_service_before_metrics_semantics_fix_utcnow",
+      "raas_services_task_service_system_metrics",
+      "raas_worker_main",
+      "raas_worker_main_before_status_semantics_fix",
+      "raas_worker_main_before_status_semantics_fix_worker_init",
+      "raas_worker_main_worker_init",
+      "sqlalchemy",
+      "sqlalchemy_orm",
+      "str",
+      "uuid"
+    ],
+    "3": [
+      "asyncio",
+      "contextlib",
+      "fastapi",
+      "fastapi_responses",
+      "fastapi_testclient",
+      "get",
+      "post",
+      "raas_api_main",
+      "raas_api_main_cancel",
+      "raas_api_main_capabilities",
+      "raas_api_main_capability",
+      "raas_api_main_health",
+      "raas_api_main_latest_frame",
+      "raas_api_main_lifespan",
+      "raas_api_main_metrics",
+      "raas_api_main_py_session",
+      "raas_api_main_robot_stream",
+      "raas_api_main_robot_stream_frames",
+      "raas_api_main_robot_telemetry",
+      "raas_api_main_robots",
+      "raas_api_main_submit_task",
+      "raas_api_main_task",
+      "raas_api_main_task_video",
+      "raas_api_main_tasks",
+      "raas_api_schemas",
+      "raas_api_schemas_capabilityout",
+      "raas_api_schemas_metricsout",
+      "raas_api_schemas_py_basemodel",
+      "raas_api_schemas_robotout",
+      "raas_api_schemas_taskcreate",
+      "raas_api_schemas_taskout",
+      "raas_api_schemas_taskresultout",
+      "raas_db_session_get_db",
+      "raas_services_task_service_cancel_task",
+      "raas_services_task_service_create_task",
+      "raas_services_task_service_get_task",
+      "raas_services_task_service_list_robots",
+      "raas_services_task_service_list_tasks",
+      "raas_services_task_service_parameters_to_dict",
+      "raas_services_task_service_py_any",
+      "raas_services_task_service_py_session",
+      "raas_services_task_service_rationale_18",
+      "raas_services_task_service_utcnow",
+      "request",
+      "tests_test_api",
+      "tests_test_api_test_health"
+    ],
+    "4": [
+      "data_final_thesis_analysis_v1_final_thesis_analysis",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_exact_mcnemar_p",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_holm_adjust",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_parse_bool",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_parse_float",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_parse_int",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_pick_column",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_py_path",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_rationale_130",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_read_csv",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_validate_file",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_wilson",
+      "data_final_thesis_analysis_v1_final_thesis_analysis_write_csv",
+      "experiments_final_thesis_analysis",
+      "experiments_final_thesis_analysis_exact_mcnemar_p",
+      "experiments_final_thesis_analysis_holm_adjust",
+      "experiments_final_thesis_analysis_parse_bool",
+      "experiments_final_thesis_analysis_parse_float",
+      "experiments_final_thesis_analysis_parse_int",
+      "experiments_final_thesis_analysis_pick_column",
+      "experiments_final_thesis_analysis_py_path",
+      "experiments_final_thesis_analysis_rationale_130",
+      "experiments_final_thesis_analysis_read_csv",
+      "experiments_final_thesis_analysis_validate_file",
+      "experiments_final_thesis_analysis_wilson",
+      "experiments_final_thesis_analysis_write_csv",
+      "math",
+      "matplotlib_pyplot",
+      "re"
+    ],
+    "5": [
+      "data_final_heldout_nominal_v1_api_schemas",
+      "data_final_heldout_nominal_v1_api_schemas_capabilityout",
+      "data_final_heldout_nominal_v1_api_schemas_metricsout",
+      "data_final_heldout_nominal_v1_api_schemas_py_basemodel",
+      "data_final_heldout_nominal_v1_api_schemas_robotout",
+      "data_final_heldout_nominal_v1_api_schemas_taskcreate",
+      "data_final_heldout_nominal_v1_api_schemas_taskout",
+      "data_final_heldout_nominal_v1_api_schemas_taskresultout",
+      "pydantic",
+      "raas_api_schemas_before_metrics_semantics_fix",
+      "raas_api_schemas_before_metrics_semantics_fix_capabilityout",
+      "raas_api_schemas_before_metrics_semantics_fix_metricsout",
+      "raas_api_schemas_before_metrics_semantics_fix_py_basemodel",
+      "raas_api_schemas_before_metrics_semantics_fix_robotout",
+      "raas_api_schemas_before_metrics_semantics_fix_taskcreate",
+      "raas_api_schemas_before_metrics_semantics_fix_taskout",
+      "raas_api_schemas_before_metrics_semantics_fix_taskresultout",
+      "raas_capabilities_models"
+    ],
+    "6": [
+      "functools",
+      "pathlib",
+      "raas_capabilities_models_capability",
+      "raas_capabilities_models_py_basemodel",
+      "raas_capabilities_registry",
+      "raas_capabilities_registry_capabilityregistry",
+      "raas_capabilities_registry_capabilityregistry_get",
+      "raas_capabilities_registry_capabilityregistry_init",
+      "raas_capabilities_registry_capabilityregistry_list",
+      "raas_capabilities_registry_capabilityregistry_load",
+      "raas_capabilities_registry_capabilityregistry_require",
+      "raas_capabilities_registry_py_path",
+      "tests_test_capabilities",
+      "tests_test_capabilities_py_path",
+      "tests_test_capabilities_test_registry_loads_all_five_capabilities",
+      "yaml"
+    ],
+    "7": [
+      "raas_artifacts_before_windows_telemetry_fix",
+      "raas_artifacts_before_windows_telemetry_fix_ensure_artifact_dirs",
+      "raas_artifacts_before_windows_telemetry_fix_live_frame_path",
+      "raas_artifacts_before_windows_telemetry_fix_py_any",
+      "raas_artifacts_before_windows_telemetry_fix_py_path",
+      "raas_artifacts_before_windows_telemetry_fix_rationale_41",
+      "raas_artifacts_before_windows_telemetry_fix_telemetry_path",
+      "raas_artifacts_before_windows_telemetry_fix_video_path",
+      "raas_artifacts_before_windows_telemetry_fix_write_telemetry"
+    ],
+    "8": [
+      "raas_worker_main_before_status_semantics_fix_utcnow",
+      "raas_worker_main_before_status_semantics_fix_worker",
+      "raas_worker_main_before_status_semantics_fix_worker_claim_task",
+      "raas_worker_main_before_status_semantics_fix_worker_execute_task",
+      "raas_worker_main_before_status_semantics_fix_worker_heartbeat",
+      "raas_worker_main_before_status_semantics_fix_worker_loop",
+      "raas_worker_main_before_status_semantics_fix_worker_register",
+      "raas_worker_main_before_status_semantics_fix_worker_stop"
+    ],
+    "9": [
+      "raas_worker_main_utcnow",
+      "raas_worker_main_worker",
+      "raas_worker_main_worker_claim_task",
+      "raas_worker_main_worker_execute_task",
+      "raas_worker_main_worker_heartbeat",
+      "raas_worker_main_worker_loop",
+      "raas_worker_main_worker_register",
+      "raas_worker_main_worker_stop"
+    ],
+    "10": [
+      "scripts_run_worker",
+      "scripts_run_worker_read_dotenvvalue"
+    ],
+    "11": [
+      "scripts_setup_nexus_windows",
+      "scripts_setup_nexus_windows_read_dotenvvalue"
+    ],
+    "12": [
+      "pkg_so101_raas"
+    ],
+    "13": [
+      "raas_api_init"
+    ],
+    "14": [
+      "raas_core_init"
+    ],
+    "15": [
+      "raas_db_init"
+    ],
+    "16": [
+      "raas_executors_init"
+    ],
+    "17": [
+      "raas_init"
+    ],
+    "18": [
+      "raas_services_init"
+    ],
+    "19": [
+      "raas_worker_init"
+    ],
+    "20": [
+      "scripts_check_last_job"
+    ],
+    "21": [
+      "scripts_diagnose_picklift"
+    ],
+    "22": [
+      "scripts_enable_real_mujoco"
+    ],
+    "23": [
+      "scripts_find_checkpoints"
+    ],
+    "24": [
+      "scripts_inspect_checkpoints"
+    ],
+    "25": [
+      "scripts_run_api"
+    ],
+    "26": [
+      "scripts_run_batch_experiment"
+    ],
+    "27": [
+      "scripts_run_dashboard"
+    ],
+    "28": [
+      "scripts_run_qualification_suite"
+    ],
+    "29": [
+      "scripts_run_robustness_pilot"
+    ],
+    "30": [
+      "scripts_run_robustness_suite"
+    ],
+    "31": [
+      "scripts_setup_windows"
+    ],
+    "32": [
+      "scripts_verify_capabilities"
+    ]
+  },
+  "cohesion": {
+    "0": 0.05583308845136644,
+    "1": 0.08221153846153846,
+    "2": 0.09722222222222222,
+    "3": 0.08019323671497584,
+    "4": 0.09852216748768473,
+    "5": 0.17647058823529413,
+    "6": 0.225,
+    "7": 0.4166666666666667,
+    "8": 0.5357142857142857,
+    "9": 0.5357142857142857,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0
+  },
+  "gods": [
+    {
+      "id": "raas_db_models_task",
+      "label": "Task",
+      "degree": 26
+    },
+    {
+      "id": "raas_db_models_robot",
+      "label": "Robot",
+      "degree": 20
+    },
+    {
+      "id": "raas_db_models_taskstatus",
+      "label": "TaskStatus",
+      "degree": 20
+    },
+    {
+      "id": "raas_executors_base_executionresult",
+      "label": "ExecutionResult",
+      "degree": 17
+    },
+    {
+      "id": "raas_db_models_taskresult",
+      "label": "TaskResult",
+      "degree": 17
+    },
+    {
+      "id": "raas_artifacts_write_telemetry",
+      "label": "write_telemetry()",
+      "degree": 15
+    },
+    {
+      "id": "raas_capabilities_registry_get_capability_registry",
+      "label": "get_capability_registry()",
+      "degree": 15
+    },
+    {
+      "id": "data_final_heldout_nominal_v1_worker_main_worker",
+      "label": "Worker",
+      "degree": 14
+    },
+    {
+      "id": "raas_db_models_robotstatus",
+      "label": "RobotStatus",
+      "degree": 14
+    },
+    {
+      "id": "raas_worker_main_before_status_semantics_fix_worker",
+      "label": "Worker",
+      "degree": 14
+    }
+  ],
+  "surprises": [
+    {
+      "source": "NexusMujocoExecutor",
+      "target": "ExecutionResult",
+      "source_files": [
+        "data/final/heldout_nominal_v1/nexus_mujoco.py",
+        "raas/executors/base.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "NexusMujocoExecutor",
+      "target": "PerturbationConfig",
+      "source_files": [
+        "data/final/heldout_nominal_v1/nexus_mujoco.py",
+        "raas/robustness.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Worker",
+      "target": "Robot",
+      "source_files": [
+        "data/final/heldout_nominal_v1/worker_main.py",
+        "raas/db/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Worker",
+      "target": "RobotStatus",
+      "source_files": [
+        "data/final/heldout_nominal_v1/worker_main.py",
+        "raas/db/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Worker",
+      "target": "Task",
+      "source_files": [
+        "data/final/heldout_nominal_v1/worker_main.py",
+        "raas/db/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `get_capability_registry()` connect `Community 0` to `Community 3`, `Community 6`?",
+      "why": "High betweenness centrality (0.038) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 15 inferred relationships involving `Task` (e.g. with `cancel_task()` and `get_task()`) actually correct?",
+      "why": "`Task` has 15 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `so101-raas` to the rest of the system?",
+      "why": "1 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.05583308845136644 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `CapabilityRegistry` connect `Community 6` to `Community 0`?",
+      "why": "High betweenness centrality (0.031) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08221153846153846 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09722222222222222 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

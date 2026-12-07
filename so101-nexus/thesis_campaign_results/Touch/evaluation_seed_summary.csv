@@ -1,0 +1,6 @@
+environment,method,seed,checkpoint,training_checkpoint_success,eval_episodes,eval_successes,eval_success_rate,eval_success_ci95_low,eval_success_ci95_high,eval_mean_return,eval_mean_episode_length
+WarpTouch-v1,ppo,1,runs\WarpTouch-v1__ppo__1__1788253585\best_agent.pt,1.0,100,99,0.99,0.9455124752390653,0.9982326134344526,20.44194463941459,44.59
+WarpTouch-v1,ppo,2,runs\WarpTouch-v1__ppo__2__1788254991\best_agent.pt,1.0,100,94,0.94,0.8752303146877748,0.9722142547333433,24.852092127657556,56.71
+WarpTouch-v1,ppo,3,runs\WarpTouch-v1__ppo__3__1788256397\best_agent.pt,1.0,100,99,0.99,0.9455124752390653,0.9982326134344526,12.378581762913376,29.24
+WarpTouch-v1,ppo,4,runs\WarpTouch-v1__ppo__4__1788257808\best_agent.pt,1.0,100,99,0.99,0.9455124752390653,0.9982326134344526,15.73429671848869,36.45
+WarpTouch-v1,ppo,5,runs\WarpTouch-v1__ppo__5__1788259219\best_agent.pt,1.0,100,97,0.97,0.915479219195973,0.9897456617765851,15.92174674386944,36.22

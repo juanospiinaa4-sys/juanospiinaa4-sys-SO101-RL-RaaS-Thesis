@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-09-05 22:56:46",
+  "env_id": "WarpPickAndPlace-v1",
+  "recipe": {
+    "trainer": "bc_ppo",
+    "exp_name": "bc_ppo",
+    "total_timesteps": 160000000,
+    "num_envs": 1024,
+    "num_steps": 16,
+    "episode_length": 512,
+    "default_seeds": [
+      1,
+      2,
+      3
+    ],
+    "demo_repo": "johnsutor/MuJoCoPickAndPlace-v1",
+    "bc_coef": 0.1,
+    "bc_pretrain_updates": 2000,
+    "success_bonus": 50.0,
+    "anneal_timesteps": 80000000,
+    "lr_min_frac": 0.1,
+    "default_enabled": false,
+    "validated_enabled": true,
+    "experimental_enabled": true,
+    "status": "upstream-validated-long",
+    "seeds": [
+      1
+    ]
+  },
+  "target_step": 159989760,
+  "runs": {
+    "1": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickAndPlace\\logs\\seed_1.log",
+      "run_dir": "runs\\WarpPickAndPlace-v1__bc_ppo__1__1788616610",
+      "final_step": 159989760,
+      "final_success": 0.1975,
+      "best_step": 152289280,
+      "best_success": 0.2375
+    }
+  }
+}

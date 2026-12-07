@@ -1,0 +1,2 @@
+environment,method,seed,checkpoint,training_checkpoint_success,checkpoint_kind,checkpoint_validation_success,checkpoint_validation_return,eval_episodes,eval_successes,eval_success_rate,eval_success_ci95_low,eval_success_ci95_high,eval_mean_return,eval_mean_episode_length
+WarpPickAndPlace-v1,bc_ppo,1,runs\WarpPickAndPlace-v1__bc_ppo__1__1788616610\best_agent.pt,0.2375,legacy,nan,nan,200,38,0.19,0.14167093792456506,0.250013585744794,0.36944364033804517,455.715

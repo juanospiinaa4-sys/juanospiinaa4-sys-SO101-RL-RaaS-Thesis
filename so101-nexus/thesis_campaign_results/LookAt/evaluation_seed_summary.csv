@@ -1,0 +1,6 @@
+environment,method,seed,checkpoint,training_checkpoint_success,eval_episodes,eval_successes,eval_success_rate,eval_success_ci95_low,eval_success_ci95_high,eval_mean_return,eval_mean_episode_length
+WarpLookAt-v1,ppo,1,runs\WarpLookAt-v1__ppo__1__1788315000\best_agent.pt,1.0,100,100,1.0,0.9630051925239981,0.9999999999999999,5.7009855907869325,8.44
+WarpLookAt-v1,ppo,2,runs\WarpLookAt-v1__ppo__2__1788316264\best_agent.pt,1.0,100,100,1.0,0.9630051925239981,0.9999999999999999,6.0415258918870105,9.0
+WarpLookAt-v1,ppo,3,runs\WarpLookAt-v1__ppo__3__1788317537\best_agent.pt,1.0,100,100,1.0,0.9630051925239981,0.9999999999999999,5.797618214206944,8.62
+WarpLookAt-v1,ppo,4,runs\WarpLookAt-v1__ppo__4__1788318813\best_agent.pt,1.0,100,100,1.0,0.9630051925239981,0.9999999999999999,4.097746491898443,6.1
+WarpLookAt-v1,ppo,5,runs\WarpLookAt-v1__ppo__5__1788320085\best_agent.pt,1.0,100,100,1.0,0.9630051925239981,0.9999999999999999,6.000683938835632,9.09

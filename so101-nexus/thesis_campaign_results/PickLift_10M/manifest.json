@@ -1,0 +1,88 @@
+{
+  "created_at": "2026-09-01 20:04:43",
+  "env_id": "WarpPickLift-v1",
+  "recipe": {
+    "trainer": "bc_ppo",
+    "exp_name": "bc_ppo",
+    "total_timesteps": 10000000,
+    "num_envs": 1024,
+    "num_steps": 16,
+    "episode_length": 512,
+    "default_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "demo_repo": "johnsutor/MuJoCoPickLift-v1",
+    "bc_coef": 0.1,
+    "bc_pretrain_updates": 2000,
+    "train_eval_freq": 50,
+    "train_eval_episodes": 10,
+    "default_enabled": true,
+    "validated_enabled": true,
+    "experimental_enabled": true,
+    "status": "thesis-efficient-bc-ppo",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "target_step": 9994240,
+  "runs": {
+    "1": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickLift\\logs\\seed_1.log",
+      "run_dir": "runs\\WarpPickLift-v1__bc_ppo__1__1788361895",
+      "final_step": 9994240,
+      "final_success": 0.97,
+      "best_step": 8372224,
+      "best_success": 0.9925
+    },
+    "2": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickLift\\logs\\seed_2.log",
+      "run_dir": "runs\\WarpPickLift-v1__bc_ppo__2__1788365122",
+      "final_step": 9994240,
+      "final_success": 0.975,
+      "best_step": 6651904,
+      "best_success": 0.9925
+    },
+    "3": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickLift\\logs\\seed_3.log",
+      "run_dir": "runs\\WarpPickLift-v1__bc_ppo__3__1788368332",
+      "final_step": 9994240,
+      "final_success": 0.9325,
+      "best_step": 9404416,
+      "best_success": 0.98
+    },
+    "4": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickLift\\logs\\seed_4.log",
+      "run_dir": "runs\\WarpPickLift-v1__bc_ppo__4__1788371565",
+      "final_step": 9994240,
+      "final_success": 0.4475,
+      "best_step": 9846784,
+      "best_success": 0.5075
+    },
+    "5": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\PickLift\\logs\\seed_5.log",
+      "run_dir": "runs\\WarpPickLift-v1__bc_ppo__5__1788374786",
+      "final_step": 9994240,
+      "final_success": 0.0,
+      "best_step": 1359872,
+      "best_success": 0.0025
+    }
+  }
+}

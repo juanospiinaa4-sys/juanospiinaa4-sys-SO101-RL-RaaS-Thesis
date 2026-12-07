@@ -1,0 +1,2 @@
+environment,method,evaluated_seeds,mean_eval_success,sd_eval_success,best_eval_success,best_seed,video,video_duration_seconds
+WarpPickAndPlace-v1,bc_ppo,1,0.19,nan,0.19,1,thesis_campaign_results\PickAndPlace\videos\PickAndPlace_best_seed_1.mp4,11.7

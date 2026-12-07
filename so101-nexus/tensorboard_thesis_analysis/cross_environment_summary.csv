@@ -1,0 +1,2 @@
+environment,method,budget_m,n_seeds,seeds,mean_best_training_success,sd_best_training_success,mean_final_training_success,sd_final_training_success,ci95_low_final_training_success,ci95_high_final_training_success,median_step_to_90pct,median_step_to_95pct,mean_final_return,mean_sps,mean_best_validation_success,sd_best_validation_success
+WarpPickAndPlace-v1,bc_ppo,160,1,1,0.23749999701976776,nan,0.19750000536441803,nan,nan,nan,nan,nan,55.03641128540039,3133.4189189189187,nan,nan

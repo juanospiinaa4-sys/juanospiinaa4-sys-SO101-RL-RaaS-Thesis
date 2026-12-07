@@ -1,0 +1,2 @@
+environment,method,seed,run,best_training_success,final_training_success,step_to_50pct,step_to_80pct,step_to_90pct,step_to_95pct,final_return,late_mean_sps,final_entropy_coef,final_bc_coef
+WarpPickAndPlace-v1,bc_ppo,1,WarpPickAndPlace-v1__bc_ppo__1__1788616610,0.2375,0.1975,nan,nan,nan,nan,55.03641128540039,3133.4189189189187,0.005005120765417814,0.10000000149011612

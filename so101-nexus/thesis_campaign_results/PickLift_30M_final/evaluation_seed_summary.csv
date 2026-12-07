@@ -1,0 +1,6 @@
+environment,method,seed,checkpoint,training_checkpoint_success,checkpoint_kind,checkpoint_validation_success,checkpoint_validation_return,eval_episodes,eval_successes,eval_success_rate,eval_success_ci95_low,eval_success_ci95_high,eval_mean_return,eval_mean_episode_length
+WarpPickLift-v1,bc_ppo,1,runs\WarpPickLift-v1__bc_ppo__1__1788526751\best_eval_agent.pt,0.8475,best_eval,1.0,1.4433035790198505,200,167,0.835,0.7773410172613647,0.8800321587733603,1.2314732916372275,128.87
+WarpPickLift-v1,bc_ppo,2,runs\WarpPickLift-v1__bc_ppo__2__1788536867\best_eval_agent.pt,0.99,best_eval,1.0,1.4360597606334864,200,200,1.0,0.9811539940816791,1,1.4395149131973852,42.62
+WarpPickLift-v1,bc_ppo,3,runs\WarpPickLift-v1__bc_ppo__3__1788546912\best_eval_agent.pt,0.0,best_eval,0.0,0.15551400283448857,200,0,0.0,0,0.018846005918320894,0.16343857821782923,512.0
+WarpPickLift-v1,bc_ppo,4,runs\WarpPickLift-v1__bc_ppo__4__1788447212\best_eval_agent.pt,0.68,best_eval,0.95,1.384527396539971,200,173,0.865,0.8107074954488287,0.9055349202307972,1.2847398015649352,122.48
+WarpPickLift-v1,bc_ppo,5,runs\WarpPickLift-v1__bc_ppo__5__1788457440\best_eval_agent.pt,0.9325,best_eval,0.95,1.3854599518257555,200,174,0.87,0.8163353692726989,0.9097185863477437,1.2733316748003758,111.985

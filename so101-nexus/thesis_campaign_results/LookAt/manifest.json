@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-09-01 20:03:56",
+  "env_id": "WarpLookAt-v1",
+  "recipe": {
+    "trainer": "ppo",
+    "exp_name": "ppo",
+    "total_timesteps": 5000000,
+    "num_envs": 1024,
+    "num_steps": 16,
+    "episode_length": 512,
+    "default_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "default_enabled": true,
+    "validated_enabled": true,
+    "experimental_enabled": true,
+    "status": "upstream-solved",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "target_step": 4997120,
+  "runs": {
+    "1": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\LookAt\\logs\\seed_1.log",
+      "run_dir": "runs\\WarpLookAt-v1__ppo__1__1788315000",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 2490368,
+      "best_success": 1.0
+    },
+    "2": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\LookAt\\logs\\seed_2.log",
+      "run_dir": "runs\\WarpLookAt-v1__ppo__2__1788316264",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 802816,
+      "best_success": 1.0
+    },
+    "3": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\LookAt\\logs\\seed_3.log",
+      "run_dir": "runs\\WarpLookAt-v1__ppo__3__1788317537",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 737280,
+      "best_success": 1.0
+    },
+    "4": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\LookAt\\logs\\seed_4.log",
+      "run_dir": "runs\\WarpLookAt-v1__ppo__4__1788318813",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 753664,
+      "best_success": 1.0
+    },
+    "5": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\LookAt\\logs\\seed_5.log",
+      "run_dir": "runs\\WarpLookAt-v1__ppo__5__1788320085",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 540672,
+      "best_success": 1.0
+    }
+  }
+}

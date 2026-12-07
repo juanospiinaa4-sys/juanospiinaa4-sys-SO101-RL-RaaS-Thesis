@@ -1,0 +1,39 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Training outputs
+runs/
+wandb/
+logs/
+outputs/
+*.log
+
+# Local service databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Generated videos
+videos/
+
+# Development tools
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store

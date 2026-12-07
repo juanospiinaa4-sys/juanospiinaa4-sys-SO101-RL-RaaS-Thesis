@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-09-01 20:04:20",
+  "env_id": "WarpMove-v1",
+  "recipe": {
+    "trainer": "ppo",
+    "exp_name": "ppo",
+    "total_timesteps": 5000000,
+    "num_envs": 1024,
+    "num_steps": 16,
+    "episode_length": 512,
+    "default_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "default_enabled": true,
+    "validated_enabled": true,
+    "experimental_enabled": true,
+    "status": "upstream-solved",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "target_step": 4997120,
+  "runs": {
+    "1": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\Move\\logs\\seed_1.log",
+      "run_dir": "runs\\WarpMove-v1__ppo__1__1788321364",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 360448,
+      "best_success": 1.0
+    },
+    "2": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\Move\\logs\\seed_2.log",
+      "run_dir": "runs\\WarpMove-v1__ppo__2__1788322608",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 344064,
+      "best_success": 1.0
+    },
+    "3": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\Move\\logs\\seed_3.log",
+      "run_dir": "runs\\WarpMove-v1__ppo__3__1788323827",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 344064,
+      "best_success": 1.0
+    },
+    "4": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\Move\\logs\\seed_4.log",
+      "run_dir": "runs\\WarpMove-v1__ppo__4__1788325072",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 458752,
+      "best_success": 1.0
+    },
+    "5": {
+      "status": "completed",
+      "return_code": 0,
+      "log_path": "thesis_campaign_results\\Move\\logs\\seed_5.log",
+      "run_dir": "runs\\WarpMove-v1__ppo__5__1788326314",
+      "final_step": 4997120,
+      "final_success": 1.0,
+      "best_step": 327680,
+      "best_success": 1.0
+    }
+  }
+}
